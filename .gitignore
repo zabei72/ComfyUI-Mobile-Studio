@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.orig
+*.log
+
+# Local credentials and environment overrides
+.env
+.env.*
+*.secret
+secrets.*
+token.txt
+api_key.txt
+api-key.txt
+
+# Local preferences, drafts, and recipe caches
+.nai_prefs.json
+.nai_prefs.json.*
+.nai_recipe_latest.naicard.json
+.nai_recipe_latest.naicard.json.*
+nai_recipe_history/
+.nai_mobile_config.json
+.nai_mobile_config.json.*
+.nai_mobile_drafts/

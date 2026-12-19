@@ -1,0 +1,21 @@
+[project]
+name = "comfyui-mobile-studio"
+version = "1.0.0"
+description = "Standalone mobile PWA controller, full-channel metadata/stealth inspector, recipe bridge, and metadata-stripped Photoshop bridge for ComfyUI"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = [
+    "Pillow>=9.5.0",
+    "numpy>=1.23.0",
+]
+
+[project.urls]
+Repository = "https://github.com/zabei72/ComfyUI-Mobile-Studio"
+"Bug Tracker" = "https://github.com/zabei72/ComfyUI-Mobile-Studio/issues"
+
+[tool.comfy]
+PublisherId = "zabei72"
+DisplayName = "ComfyUI Mobile Studio"
+
+[tool.setuptools]
+py-modules = []

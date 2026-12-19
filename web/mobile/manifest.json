@@ -1,0 +1,19 @@
+{
+  "name": "ComfyUI Mobile Studio",
+  "short_name": "Mobile Studio",
+  "description": "手机端直控 ComfyUI 全部节点、角色坐标、浪白画风与图片全通道元数据检测",
+  "start_url": "/mobile/",
+  "scope": "/mobile/",
+  "display": "standalone",
+  "background_color": "#0B0C10",
+  "theme_color": "#0B0C10",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/mobile/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
